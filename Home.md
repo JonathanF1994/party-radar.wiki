@@ -1,0 +1,3 @@
+# Welcome to the party-radar wiki!
+## What is party-radar?
+Party-radar is an Java based project. Party-rade would be an android app, where you can see partys by rating in a defined distance. Some features are a live chat, where you can communicate with the peoples wich are on the party. A ratingsystem. A feature for Party-Companys to create advertising space. There would be a abo for a less price. As standard user you're ble to create advertising space for a uniquely payment.
